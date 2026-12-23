@@ -1,0 +1,333 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap');
+
+:root {
+  --bg: #050916;
+  --panel: #0b1224;
+  --panel-2: #101a30;
+  --line: #26334c;
+  --gold: #ffb51b;
+  --gold-bright: #ffc52e;
+  --muted: #8994a9;
+  --white: #f5f7fb;
+  --teal: #20d6c0;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--white);
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* The narrow strip at the top continuously scrolls from right to left. */
+.ticker {
+  height: 20px;
+  overflow: hidden;
+  border-bottom: 1px solid #1d2940;
+  background: #070b19;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 34s linear infinite;
+}
+.ticker-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 13px;
+  padding-right: 26px;
+  font: 7px 'Share Tech Mono', monospace;
+  letter-spacing: .65px;
+  color: #b9c0cf;
+}
+.ticker-group i {
+  color: var(--gold);
+  font-style: normal;
+  font-size: 6px;
+}
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker:hover .ticker-track { animation-play-state: paused; }
+
+.page {
+  min-height: calc(100vh - 20px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 16px 34px;
+}
+.phone {
+  width: 208px;
+  overflow: hidden;
+  border: 1px solid #293650;
+  border-radius: 9px;
+  background: #0a1122;
+  box-shadow: 0 0 24px rgba(255, 181, 27, .12), 0 10px 36px rgba(0,0,0,.5);
+}
+.terminal-bar {
+  height: 21px;
+  padding: 0 9px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #10182a;
+  border-bottom: 1px solid #25314a;
+}
+.terminal-name {
+  color: #dbe3ee;
+  font: 6px 'Share Tech Mono', monospace;
+  letter-spacing: .2px;
+}
+
+.profile-picture {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #ffb51b;
+  box-shadow: 0 0 15px rgba(255,181,27,0.3);
+}
+
+.profile-picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.terminal-name b {
+  display: inline-block;
+  width: 5px; height: 5px;
+  margin-right: 4px;
+  border-radius: 50%;
+  background: #26d7a2;
+  box-shadow: 0 0 5px #26d7a2;
+}
+.window-dots { display: flex; gap: 4px; }
+.window-dots i { width: 5px; height: 5px; border-radius: 50%; background: #e5a21b; }
+.window-dots i:nth-child(2) { background: #f47d32; }
+.window-dots i:nth-child(3) { background: #e64b55; }
+
+.hero {
+  padding: 12px 11px 11px;
+  text-align: center;
+  background: linear-gradient(180deg, #111b30, #0b1224);
+}
+.logo-mark {
+  position: relative;
+  width: 42px; height: 42px;
+  margin: 0 auto 7px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--gold-bright);
+  border-radius: 10px;
+  color: var(--gold-bright);
+  font-size: 23px;
+  box-shadow: 0 0 13px rgba(255,181,27,.12), inset 0 0 10px rgba(255,181,27,.05);
+}
+.logo-mark small {
+  position: absolute;
+  right: -5px; bottom: -3px;
+  padding: 1px 3px;
+  border: 1px solid #19c9b7;
+  border-radius: 2px;
+  background: #073c3b;
+  color: #39f0d7;
+  font: 5px 'Share Tech Mono', monospace;
+}
+h1 {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: .25px;
+}
+.tagline {
+  margin: 3px 0 8px;
+  color: var(--gold);
+  font: 5.5px 'Share Tech Mono', monospace;
+  letter-spacing: .8px;
+}
+.pills {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+.pills span {
+  padding: 3px 6px;
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  color: var(--gold-bright);
+  font: 5px 'Share Tech Mono', monospace;
+  white-space: nowrap;
+}
+.pills span:nth-child(2) { border-color: #ed5867; color: #ff7480; }
+.pills span:nth-child(3) { border-color: #16b8d0; color: #48d9ee; }
+.join-button {
+  min-height: 28px;
+  width: 100%;
+  padding: 8px 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border-radius: 7px;
+  background: linear-gradient(100deg, #ffad13, #ffc22a);
+  box-shadow: 0 4px 13px rgba(255,174,19,.16);
+  color: #101522;
+  text-decoration: none;
+  font-size: 6.5px;
+  font-weight: 800;
+  letter-spacing: .15px;
+}
+.join-button:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.telegram-icon {
+  width: 11px; height: 11px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: #101522;
+  color: #ffbf27;
+  font-size: 7px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #27334b;
+  border-bottom: 1px solid #27334b;
+  background: #0c1427;
+}
+.stats div {
+  padding: 8px 2px 7px;
+  text-align: center;
+  border-right: 1px solid #27334b;
+}
+.stats div:last-child { border-right: 0; }
+.stats strong {
+  display: block;
+  color: var(--gold-bright);
+  font-size: 8px;
+  line-height: 1.3;
+}
+.stats small {
+  display: block;
+  margin-top: 2px;
+  color: #8792a7;
+  font: 5px 'Share Tech Mono', monospace;
+}
+.chart-section { padding: 10px 9px 9px; }
+.section-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  margin-bottom: 7px;
+  color: #8e9ab0;
+  font: 5px 'Share Tech Mono', monospace;
+}
+.section-caption span:first-child { color: #aeb8c9; }
+.chart {
+  height: 40px;
+  padding: 6px 7px 4px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 7px;
+  border: 1px solid #27334b;
+  border-radius: 5px;
+  background: #080e1d;
+}
+.bar { width: 5px; min-height: 6px; border-radius: 1px 1px 0 0; }
+.bar.red { background: #f04e5e; box-shadow: 0 0 5px rgba(240,78,94,.15); }
+.bar.green { background: #35d3a4; box-shadow: 0 0 5px rgba(53,211,164,.15); }
+.feature-list { padding: 0 8px 8px; display: grid; gap: 6px; }
+.feature {
+  min-height: 31px;
+  padding: 5px 6px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #25314a;
+  border-radius: 6px;
+  background: #0d1629;
+}
+.feature-icon {
+  flex: 0 0 19px;
+  width: 19px; height: 19px;
+  display: grid; place-items: center;
+  border-radius: 5px;
+  background: #172039;
+  font-size: 11px;
+}
+.feature-icon.gold { color: #f4b526; }
+.feature-icon.teal { color: #38d7bf; }
+.feature-icon.blue { color: #45cde9; }
+.feature h2 { margin: 0 0 2px; font-size: 6.2px; font-weight: 700; }
+.feature p { margin: 0; color: #9aa6ba; font: 5px 'Share Tech Mono', monospace; }
+.risk-box {
+  margin: 0 8px 8px;
+  padding: 7px;
+  border: 1px solid #a47b25;
+  border-radius: 6px;
+  background: rgba(153, 104, 14, .10);
+  color: #e2c16e;
+  font: 5.3px/1.55 'Share Tech Mono', monospace;
+}
+.risk-box strong { color: #ffc42c; }
+.footer {
+  padding: 7px 5px 8px;
+  border-top: 1px solid #28334b;
+  background: #0c1427;
+  text-align: center;
+}
+.footer nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 7px; }
+.footer a {
+  color: #f6b52a;
+  text-decoration: none;
+  font: 5.3px 'Share Tech Mono', monospace;
+}
+.footer a:hover { color: #ffe08b; }
+.footer small {
+  display: block;
+  margin-top: 5px;
+  color: #65728a;
+  font: 4px 'Share Tech Mono', monospace;
+  letter-spacing: .35px;
+}
+
+@media (max-width: 480px) {
+  .page { padding: 28px 12px; }
+  .phone { width: min(100%, 300px); }
+  .terminal-bar { height: 25px; padding: 0 11px; }
+  .terminal-name { font-size: 7px; }
+  .hero { padding: 16px 14px 13px; }
+  .logo-mark { width: 50px; height: 50px; font-size: 27px; }
+  h1 { font-size: 16px; }
+  .tagline { font-size: 6.5px; }
+  .pills span { font-size: 6px; padding: 4px 7px; }
+  .join-button { min-height: 36px; font-size: 8px; }
+  .stats strong { font-size: 10px; }
+  .stats small { font-size: 6px; }
+  .chart-section { padding: 12px 11px 10px; }
+  .section-caption { font-size: 6px; }
+  .chart { height: 48px; }
+  .bar { width: 7px; }
+  .feature-list { padding: 0 10px 10px; gap: 7px; }
+  .feature { min-height: 38px; padding: 7px; }
+  .feature-icon { width: 23px; height: 23px; flex-basis: 23px; }
+  .feature h2 { font-size: 8px; }
+  .feature p { font-size: 6px; }
+  .risk-box { margin: 0 10px 10px; padding: 8px; font-size: 6.2px; }
+  .footer a { font-size: 6px; }
+  .footer small { font-size: 4.8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; }
+  html { scroll-behavior: auto; }
+}
