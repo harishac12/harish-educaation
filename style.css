@@ -301,32 +301,132 @@ h1 {
   letter-spacing: .35px;
 }
 
+
 @media (max-width: 480px) {
-  .page { padding: 28px 12px; }
-  .phone { width: min(100%, 300px); }
-  .terminal-bar { height: 25px; padding: 0 11px; }
-  .terminal-name { font-size: 7px; }
-  .hero { padding: 16px 14px 13px; }
-  .logo-mark { width: 50px; height: 50px; font-size: 27px; }
-  h1 { font-size: 16px; }
-  .tagline { font-size: 6.5px; }
-  .pills span { font-size: 6px; padding: 4px 7px; }
-  .join-button { min-height: 36px; font-size: 8px; }
-  .stats strong { font-size: 10px; }
-  .stats small { font-size: 6px; }
-  .chart-section { padding: 12px 11px 10px; }
-  .section-caption { font-size: 6px; }
-  .chart { height: 48px; }
-  .bar { width: 7px; }
-  .feature-list { padding: 0 10px 10px; gap: 7px; }
-  .feature { min-height: 38px; padding: 7px; }
-  .feature-icon { width: 23px; height: 23px; flex-basis: 23px; }
-  .feature h2 { font-size: 8px; }
-  .feature p { font-size: 6px; }
-  .risk-box { margin: 0 10px 10px; padding: 8px; font-size: 6.2px; }
-  .footer a { font-size: 6px; }
-  .footer small { font-size: 4.8px; }
+  .page {
+    padding: 20px 14px;
+    align-items: flex-start;
+  }
+
+  .phone {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .terminal-bar {
+    height: 32px;
+    padding: 0 13px;
+  }
+
+  .terminal-name {
+    font-size: 9px;
+  }
+
+  .hero {
+    padding: 22px 16px 18px;
+  }
+
+  .profile-picture {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-size: 21px;
+  }
+
+  .tagline {
+    font-size: 9px;
+  }
+
+  .pills {
+    gap: 6px;
+  }
+
+  .pills span {
+    font-size: 8px;
+    padding: 5px 8px;
+  }
+
+  .join-button {
+    min-height: 48px;
+    font-size: 11px;
+  }
+
+  .stats {
+    padding: 4px 0;
+  }
+
+  .stats strong {
+    font-size: 14px;
+  }
+
+  .stats small {
+    font-size: 8px;
+  }
+
+  .chart-section {
+    padding: 16px 13px;
+  }
+
+  .section-caption {
+    font-size: 8px;
+  }
+
+  .chart {
+    height: 65px;
+  }
+
+  .bar {
+    width: 8px;
+  }
+
+  .feature-list {
+    padding: 0 13px 14px;
+    gap: 9px;
+  }
+
+  .feature {
+    min-height: 52px;
+    padding: 9px;
+  }
+
+  .feature-icon {
+    width: 30px;
+    height: 30px;
+    flex-basis: 30px;
+    font-size: 15px;
+  }
+
+  .feature h2 {
+    font-size: 11px;
+  }
+
+  .feature p {
+    font-size: 8px;
+  }
+
+  .risk-box {
+    margin: 0 13px 13px;
+    padding: 11px;
+    font-size: 9px;
+  }
+
+  .footer {
+    padding: 12px 8px;
+  }
+
+  .footer a {
+    font-size: 8px;
+  }
+
+  .footer small {
+    font-size: 7px;
+  }
 }
+
 @media (prefers-reduced-motion: reduce) {
   .ticker-track { animation: none; }
   html { scroll-behavior: auto; }
